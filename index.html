@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerHub - Las Mejores Hamburguesas</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome (para iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Hoja de Estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <a href="#" class="logo">BurgerHub</a>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-hamburguesa" id="menu-hamburguesa">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>La Hamburguesa Perfecta te Espera</h1>
+                <p>Hechas con ingredientes frescos y carne 100% de primera. ¡Pide la tuya ahora!</p>
+                <a href="#menu" class="btn-primario">Ver Menú</a>
+            </div>
+        </section>
+
+        <!-- Sección Menú -->
+        <section id="menu" class="container">
+            <h2 class="seccion-titulo">Nuestro Menú</h2>
+            <div class="menu-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Burger+Clásica" alt="Hamburguesa Clásica">
+                    <h3>Burger Clásica</h3>
+                    <p>Carne de res, lechuga, tomate, cebolla y nuestra salsa especial.</p>
+                    <span class="precio">$8.99</span>
+                </div>
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Doble+Queso" alt="Hamburguesa Doble Queso">
+                    <h3>Doble Queso</h3>
+                    <p>Doble carne, doble queso cheddar, pepinillos y kétchup.</p>
+                    <span class="precio">$11.50</span>
+                </div>
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Burger+Pollo" alt="Hamburguesa de Pollo">
+                    <h3>Burger de Pollo Crujiente</h3>
+                    <p>Pechuga de pollo empanizada, mayonesa y lechuga fresca.</p>
+                    <span class="precio">$9.75</span>
+                </div>
+                <!-- Producto 4 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Opción+Vegana" alt="Opción Vegana">
+                    <h3>Opción Vegana</h3>
+                    <p>Hamburguesa a base de plantas, aguacate, rúcula y tomate.</p>
+                    <span class="precio">$10.99</span>
+                </div>
+                <!-- Producto 5 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Papas+Fritas" alt="Papas Fritas">
+                    <h3>Papas Fritas</h3>
+                    <p>Crujientes por fuera, suaves por dentro. El acompañante perfecto.</p>
+                    <span class="precio">$3.50</span>
+                </div>
+                <!-- Producto 6 -->
+                <div class="producto-card">
+                    <img src="https://via.placeholder.com/300x200/FF6700/FFFFFF?text=Refrescos" alt="Refrescos">
+                    <h3>Refrescos Grandes</h3>
+                    <p>Variedad de sabores para acompañar tu comida.</p>
+                    <span class="precio">$2.50</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Nosotros -->
+        <section id="sobre-nosotros" class="container">
+             <h2 class="seccion-titulo">Nuestra Historia</h2>
+             <div class="sobre-nosotros-content">
+                <img src="https://via.placeholder.com/500x350/1A1A1A/FFFFFF?text=Nuestro+Local" alt="Restaurante BurgerHub">
+                <div class="texto-sobre-nosotros">
+                    <p>En BurgerHub, nacimos de una idea simple: hacer hamburguesas extraordinarias. Creemos en la calidad por encima de todo. Por eso, seleccionamos cuidadosamente cada ingrediente, desde la carne de primera hasta los vegetales más frescos del mercado local. Nuestra pasión es servirte una comida rápida que no compromete el sabor ni la calidad.</p>
+                </div>
+             </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="container">
+            <h2 class="seccion-titulo">Contáctanos</h2>
+            <form id="formulario-contacto">
+                <div class="campo-form">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo-form">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="campo-form">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primario">Enviar Mensaje</button>
+                <p id="form-mensaje-estado"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 BurgerHub. Todos los derechos reservados.</p>
+        <div class="redes-sociales">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script de JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
